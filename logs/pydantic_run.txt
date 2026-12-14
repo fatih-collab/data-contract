@@ -1,0 +1,14 @@
+[PASS] VALID - PAID lengkap
+[PASS] VALID - PENDING tanpa payment_date
+[FAIL] INVALID - customer_id negatif
+       - customer_id: Input should be greater than 0
+[FAIL] INVALID - amount negatif
+       - amount: Input should be greater than or equal to 0
+[FAIL] INVALID - status tidak dikenal
+       - status: Input should be 'PAID', 'PENDING' or 'CANCELLED'
+[FAIL] INVALID - PAID tanpa payment_date
+       - (record): Value error, payment_date wajib diisi jika status = PAID
+[FAIL] INVALID - field ekstra (coupon_code)
+       - coupon_code: Extra inputs are not permitted
+[FAIL] INVALID - tipe salah (amount string)
+       - amount: Input should be a valid number

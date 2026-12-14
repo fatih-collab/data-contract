@@ -1,0 +1,3 @@
+order_id,customer_id,amount,status,transaction_date,payment_date,coupon_code
+3001,701,150000.0,PAID,2026-11-08,2026-11-08,DISC10
+3002,702,99000.0,PENDING,2026-11-08,,DISC20

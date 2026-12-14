@@ -1,0 +1,45 @@
+
+======================================================================
+Batch: orders_valid.csv
+Success: True  | 11/11 expectation lolos
+  [OK  ] expect_column_values_to_not_be_null(order_id)
+  [OK  ] expect_column_values_to_be_unique(order_id)
+  [OK  ] expect_column_values_to_not_be_null(customer_id)
+  [OK  ] expect_column_values_to_be_between(customer_id)
+  [OK  ] expect_column_values_to_not_be_null(amount)
+  [OK  ] expect_column_values_to_be_between(amount)
+  [OK  ] expect_column_values_to_not_be_null(status)
+  [OK  ] expect_column_values_to_be_in_set(status)
+  [OK  ] expect_column_values_to_not_be_null(transaction_date)
+  [OK  ] expect_column_values_to_not_be_null(payment_date) [PAID only]
+  [OK  ] expect_table_columns_to_match_set((tabel))
+
+======================================================================
+Batch: orders_invalid.csv
+Success: False  | 7/11 expectation lolos
+  [OK  ] expect_column_values_to_not_be_null(order_id)
+  [OK  ] expect_column_values_to_be_unique(order_id)
+  [OK  ] expect_column_values_to_not_be_null(customer_id)
+  [FAIL] expect_column_values_to_be_between(customer_id)  -> 1 nilai melanggar
+  [OK  ] expect_column_values_to_not_be_null(amount)
+  [FAIL] expect_column_values_to_be_between(amount)  -> 1 nilai melanggar
+  [OK  ] expect_column_values_to_not_be_null(status)
+  [FAIL] expect_column_values_to_be_in_set(status)  -> 1 nilai melanggar
+  [OK  ] expect_column_values_to_not_be_null(transaction_date)
+  [FAIL] expect_column_values_to_not_be_null(payment_date) [PAID only]  -> 1 nilai melanggar
+  [OK  ] expect_table_columns_to_match_set((tabel))
+
+======================================================================
+Batch: orders_schema_broken.csv
+Success: False  | 10/11 expectation lolos
+  [OK  ] expect_column_values_to_not_be_null(order_id)
+  [OK  ] expect_column_values_to_be_unique(order_id)
+  [OK  ] expect_column_values_to_not_be_null(customer_id)
+  [OK  ] expect_column_values_to_be_between(customer_id)
+  [OK  ] expect_column_values_to_not_be_null(amount)
+  [OK  ] expect_column_values_to_be_between(amount)
+  [OK  ] expect_column_values_to_not_be_null(status)
+  [OK  ] expect_column_values_to_be_in_set(status)
+  [OK  ] expect_column_values_to_not_be_null(transaction_date)
+  [OK  ] expect_column_values_to_not_be_null(payment_date) [PAID only]
+  [FAIL] expect_table_columns_to_match_set((tabel))  ->  nilai melanggar

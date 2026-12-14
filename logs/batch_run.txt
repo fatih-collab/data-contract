@@ -1,0 +1,30 @@
+======================================================================
+Batch      : orders_valid.csv  (5 record)
+Hasil      : PASS  (semua 5 record sesuai kontrak)
+Keputusan  : BATCH DITERIMA - 5 baris ditulis ke warehouse_orders.csv.
+
+Isi warehouse sekarang: 5 baris
+======================================================================
+Batch      : orders_invalid.csv  (5 record)
+Hasil      : FAIL  (4 dari 5 record melanggar kontrak)
+  baris 2:
+     - customer_id: Input should be greater than 0
+  baris 3:
+     - amount: Input should be greater than or equal to 0
+  baris 4:
+     - status: Input should be 'PAID', 'PENDING' or 'CANCELLED'
+  baris 5:
+     - (record): Value error, payment_date wajib diisi jika status = PAID
+Keputusan  : BATCH DITOLAK - tidak ada data ditulis ke warehouse.
+
+Isi warehouse sekarang: 5 baris
+======================================================================
+Batch      : orders_schema_broken.csv  (2 record)
+Hasil      : FAIL  (2 dari 2 record melanggar kontrak)
+  baris 1:
+     - coupon_code: Extra inputs are not permitted
+  baris 2:
+     - coupon_code: Extra inputs are not permitted
+Keputusan  : BATCH DITOLAK - tidak ada data ditulis ke warehouse.
+
+Isi warehouse sekarang: 5 baris
